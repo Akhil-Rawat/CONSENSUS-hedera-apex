@@ -1,0 +1,927 @@
+[
+    {
+        "customerId": "CUST-0001",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 125000,
+        "debtToIncome": 0.28,
+        "creditHistory": 72,
+        "employmentYears": 8,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 740
+    },
+    {
+        "customerId": "CUST-0002",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 85000,
+        "debtToIncome": 0.42,
+        "creditHistory": 36,
+        "employmentYears": 3,
+        "expectedDecision": "REVIEW",
+        "expectedScore": 640
+    },
+    {
+        "customerId": "CUST-0003",
+        "computationType": "AML_CHECK",
+        "transactionVolume": 250000,
+        "uniqueCountries": 3,
+        "expectedRisk": "LOW"
+    },
+    {
+        "customerId": "CUST-0004",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 280000,
+        "debtToIncome": 0.15,
+        "creditHistory": 120,
+        "employmentYears": 15,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 820
+    },
+    {
+        "customerId": "CUST-0005",
+        "computationType": "COLLATERAL_VALUATION",
+        "assetType": "REAL_ESTATE",
+        "marketValue": 1500000,
+        "expectedHaircut": 0.20
+    },
+    {
+        "customerId": "CUST-0006",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 45000,
+        "debtToIncome": 0.55,
+        "creditHistory": 18,
+        "employmentYears": 1,
+        "expectedDecision": "DECLINED",
+        "expectedScore": 520
+    },
+    {
+        "customerId": "CUST-0007",
+        "computationType": "RISK_MODEL",
+        "portfolioValue": 5000000,
+        "dailyReturns": [
+            -0.02,
+            0.01,
+            -0.005,
+            0.03,
+            -0.01
+        ],
+        "confidence": 0.95
+    },
+    {
+        "customerId": "CUST-0008",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 175000,
+        "debtToIncome": 0.22,
+        "creditHistory": 96,
+        "employmentYears": 10,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 790
+    },
+    {
+        "customerId": "CUST-0009",
+        "computationType": "AML_CHECK",
+        "transactionVolume": 2500000,
+        "uniqueCountries": 12,
+        "expectedRisk": "HIGH"
+    },
+    {
+        "customerId": "CUST-0010",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 95000,
+        "debtToIncome": 0.38,
+        "creditHistory": 48,
+        "employmentYears": 5,
+        "expectedDecision": "REVIEW",
+        "expectedScore": 670
+    },
+    {
+        "customerId": "CUST-0011",
+        "computationType": "KYC_ASSESSMENT",
+        "documentType": "PASSPORT",
+        "country": "US",
+        "verificationLevel": "ENHANCED"
+    },
+    {
+        "customerId": "CUST-0012",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 320000,
+        "debtToIncome": 0.12,
+        "creditHistory": 180,
+        "employmentYears": 20,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 845
+    },
+    {
+        "customerId": "CUST-0013",
+        "computationType": "COLLATERAL_VALUATION",
+        "assetType": "SECURITIES",
+        "marketValue": 800000,
+        "expectedHaircut": 0.15
+    },
+    {
+        "customerId": "CUST-0014",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 62000,
+        "debtToIncome": 0.48,
+        "creditHistory": 24,
+        "employmentYears": 2,
+        "expectedDecision": "DECLINED",
+        "expectedScore": 560
+    },
+    {
+        "customerId": "CUST-0015",
+        "computationType": "AML_CHECK",
+        "transactionVolume": 50000,
+        "uniqueCountries": 1,
+        "expectedRisk": "LOW"
+    },
+    {
+        "customerId": "CUST-0016",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 220000,
+        "debtToIncome": 0.25,
+        "creditHistory": 108,
+        "employmentYears": 14,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 800
+    },
+    {
+        "customerId": "CUST-0017",
+        "computationType": "RISK_MODEL",
+        "portfolioValue": 12000000,
+        "dailyReturns": [
+            -0.03,
+            0.02,
+            -0.01,
+            0.015,
+            -0.025
+        ],
+        "confidence": 0.99
+    },
+    {
+        "customerId": "CUST-0018",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 150000,
+        "debtToIncome": 0.30,
+        "creditHistory": 60,
+        "employmentYears": 7,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 750
+    },
+    {
+        "customerId": "CUST-0019",
+        "computationType": "COLLATERAL_VALUATION",
+        "assetType": "COMMERCIAL_PROPERTY",
+        "marketValue": 3200000,
+        "expectedHaircut": 0.30
+    },
+    {
+        "customerId": "CUST-0020",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 55000,
+        "debtToIncome": 0.52,
+        "creditHistory": 12,
+        "employmentYears": 1,
+        "expectedDecision": "DECLINED",
+        "expectedScore": 510
+    },
+    {
+        "customerId": "CUST-0021",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 198000,
+        "debtToIncome": 0.20,
+        "creditHistory": 84,
+        "employmentYears": 11,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 785
+    },
+    {
+        "customerId": "CUST-0022",
+        "computationType": "AML_CHECK",
+        "transactionVolume": 750000,
+        "uniqueCountries": 7,
+        "expectedRisk": "MEDIUM"
+    },
+    {
+        "customerId": "CUST-0023",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 110000,
+        "debtToIncome": 0.35,
+        "creditHistory": 54,
+        "employmentYears": 6,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 710
+    },
+    {
+        "customerId": "CUST-0024",
+        "computationType": "KYC_ASSESSMENT",
+        "documentType": "DRIVERS_LICENSE",
+        "country": "UK",
+        "verificationLevel": "STANDARD"
+    },
+    {
+        "customerId": "CUST-0025",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 340000,
+        "debtToIncome": 0.10,
+        "creditHistory": 156,
+        "employmentYears": 18,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 840
+    },
+    {
+        "customerId": "CUST-0026",
+        "computationType": "RISK_MODEL",
+        "portfolioValue": 800000,
+        "dailyReturns": [
+            -0.01,
+            0.005,
+            -0.002,
+            0.01,
+            -0.008
+        ],
+        "confidence": 0.95
+    },
+    {
+        "customerId": "CUST-0027",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 78000,
+        "debtToIncome": 0.40,
+        "creditHistory": 30,
+        "employmentYears": 3,
+        "expectedDecision": "REVIEW",
+        "expectedScore": 630
+    },
+    {
+        "customerId": "CUST-0028",
+        "computationType": "COLLATERAL_VALUATION",
+        "assetType": "REAL_ESTATE",
+        "marketValue": 950000,
+        "expectedHaircut": 0.20
+    },
+    {
+        "customerId": "CUST-0029",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 250000,
+        "debtToIncome": 0.18,
+        "creditHistory": 132,
+        "employmentYears": 16,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 815
+    },
+    {
+        "customerId": "CUST-0030",
+        "computationType": "AML_CHECK",
+        "transactionVolume": 3800000,
+        "uniqueCountries": 15,
+        "expectedRisk": "HIGH"
+    },
+    {
+        "customerId": "CUST-0031",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 140000,
+        "debtToIncome": 0.32,
+        "creditHistory": 66,
+        "employmentYears": 8,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 735
+    },
+    {
+        "customerId": "CUST-0032",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 42000,
+        "debtToIncome": 0.60,
+        "creditHistory": 6,
+        "employmentYears": 0,
+        "expectedDecision": "DECLINED",
+        "expectedScore": 480
+    },
+    {
+        "customerId": "CUST-0033",
+        "computationType": "KYC_ASSESSMENT",
+        "documentType": "NATIONAL_ID",
+        "country": "DE",
+        "verificationLevel": "ENHANCED"
+    },
+    {
+        "customerId": "CUST-0034",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 185000,
+        "debtToIncome": 0.24,
+        "creditHistory": 78,
+        "employmentYears": 9,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 775
+    },
+    {
+        "customerId": "CUST-0035",
+        "computationType": "COLLATERAL_VALUATION",
+        "assetType": "SECURITIES",
+        "marketValue": 2100000,
+        "expectedHaircut": 0.15
+    },
+    {
+        "customerId": "CUST-0036",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 72000,
+        "debtToIncome": 0.45,
+        "creditHistory": 42,
+        "employmentYears": 4,
+        "expectedDecision": "REVIEW",
+        "expectedScore": 650
+    },
+    {
+        "customerId": "CUST-0037",
+        "computationType": "RISK_MODEL",
+        "portfolioValue": 25000000,
+        "dailyReturns": [
+            -0.04,
+            0.03,
+            -0.02,
+            0.025,
+            -0.015
+        ],
+        "confidence": 0.99
+    },
+    {
+        "customerId": "CUST-0038",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 290000,
+        "debtToIncome": 0.14,
+        "creditHistory": 144,
+        "employmentYears": 17,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 830
+    },
+    {
+        "customerId": "CUST-0039",
+        "computationType": "AML_CHECK",
+        "transactionVolume": 120000,
+        "uniqueCountries": 2,
+        "expectedRisk": "LOW"
+    },
+    {
+        "customerId": "CUST-0040",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 105000,
+        "debtToIncome": 0.36,
+        "creditHistory": 48,
+        "employmentYears": 5,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 700
+    },
+    {
+        "customerId": "CUST-0041",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 160000,
+        "debtToIncome": 0.27,
+        "creditHistory": 90,
+        "employmentYears": 10,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 760
+    },
+    {
+        "customerId": "CUST-0042",
+        "computationType": "COLLATERAL_VALUATION",
+        "assetType": "COMMERCIAL_PROPERTY",
+        "marketValue": 5800000,
+        "expectedHaircut": 0.30
+    },
+    {
+        "customerId": "CUST-0043",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 88000,
+        "debtToIncome": 0.40,
+        "creditHistory": 36,
+        "employmentYears": 4,
+        "expectedDecision": "REVIEW",
+        "expectedScore": 655
+    },
+    {
+        "customerId": "CUST-0044",
+        "computationType": "KYC_ASSESSMENT",
+        "documentType": "PASSPORT",
+        "country": "JP",
+        "verificationLevel": "STANDARD"
+    },
+    {
+        "customerId": "CUST-0045",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 210000,
+        "debtToIncome": 0.22,
+        "creditHistory": 102,
+        "employmentYears": 13,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 795
+    },
+    {
+        "customerId": "CUST-0046",
+        "computationType": "RISK_MODEL",
+        "portfolioValue": 3500000,
+        "dailyReturns": [
+            -0.015,
+            0.01,
+            -0.005,
+            0.02,
+            -0.012
+        ],
+        "confidence": 0.95
+    },
+    {
+        "customerId": "CUST-0047",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 135000,
+        "debtToIncome": 0.30,
+        "creditHistory": 60,
+        "employmentYears": 7,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 740
+    },
+    {
+        "customerId": "CUST-0048",
+        "computationType": "AML_CHECK",
+        "transactionVolume": 1800000,
+        "uniqueCountries": 9,
+        "expectedRisk": "MEDIUM"
+    },
+    {
+        "customerId": "CUST-0049",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 52000,
+        "debtToIncome": 0.50,
+        "creditHistory": 18,
+        "employmentYears": 1,
+        "expectedDecision": "DECLINED",
+        "expectedScore": 540
+    },
+    {
+        "customerId": "CUST-0050",
+        "computationType": "COLLATERAL_VALUATION",
+        "assetType": "REAL_ESTATE",
+        "marketValue": 2250000,
+        "expectedHaircut": 0.20
+    },
+    {
+        "customerId": "CUST-0051",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 300000,
+        "debtToIncome": 0.16,
+        "creditHistory": 168,
+        "employmentYears": 19,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 835
+    },
+    {
+        "customerId": "CUST-0052",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 98000,
+        "debtToIncome": 0.37,
+        "creditHistory": 42,
+        "employmentYears": 5,
+        "expectedDecision": "REVIEW",
+        "expectedScore": 680
+    },
+    {
+        "customerId": "CUST-0053",
+        "computationType": "KYC_ASSESSMENT",
+        "documentType": "NATIONAL_ID",
+        "country": "FR",
+        "verificationLevel": "ENHANCED"
+    },
+    {
+        "customerId": "CUST-0054",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 175000,
+        "debtToIncome": 0.25,
+        "creditHistory": 84,
+        "employmentYears": 10,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 770
+    },
+    {
+        "customerId": "CUST-0055",
+        "computationType": "AML_CHECK",
+        "transactionVolume": 500000,
+        "uniqueCountries": 5,
+        "expectedRisk": "MEDIUM"
+    },
+    {
+        "customerId": "CUST-0056",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 225000,
+        "debtToIncome": 0.20,
+        "creditHistory": 114,
+        "employmentYears": 14,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 805
+    },
+    {
+        "customerId": "CUST-0057",
+        "computationType": "RISK_MODEL",
+        "portfolioValue": 9000000,
+        "dailyReturns": [
+            -0.025,
+            0.015,
+            -0.01,
+            0.02,
+            -0.018
+        ],
+        "confidence": 0.99
+    },
+    {
+        "customerId": "CUST-0058",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 67000,
+        "debtToIncome": 0.44,
+        "creditHistory": 30,
+        "employmentYears": 3,
+        "expectedDecision": "REVIEW",
+        "expectedScore": 620
+    },
+    {
+        "customerId": "CUST-0059",
+        "computationType": "COLLATERAL_VALUATION",
+        "assetType": "SECURITIES",
+        "marketValue": 1350000,
+        "expectedHaircut": 0.15
+    },
+    {
+        "customerId": "CUST-0060",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 155000,
+        "debtToIncome": 0.28,
+        "creditHistory": 72,
+        "employmentYears": 8,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 745
+    },
+    {
+        "customerId": "CUST-0061",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 48000,
+        "debtToIncome": 0.56,
+        "creditHistory": 12,
+        "employmentYears": 1,
+        "expectedDecision": "DECLINED",
+        "expectedScore": 500
+    },
+    {
+        "customerId": "CUST-0062",
+        "computationType": "AML_CHECK",
+        "transactionVolume": 4200000,
+        "uniqueCountries": 18,
+        "expectedRisk": "HIGH"
+    },
+    {
+        "customerId": "CUST-0063",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 190000,
+        "debtToIncome": 0.21,
+        "creditHistory": 96,
+        "employmentYears": 11,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 790
+    },
+    {
+        "customerId": "CUST-0064",
+        "computationType": "KYC_ASSESSMENT",
+        "documentType": "DRIVERS_LICENSE",
+        "country": "CA",
+        "verificationLevel": "STANDARD"
+    },
+    {
+        "customerId": "CUST-0065",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 115000,
+        "debtToIncome": 0.34,
+        "creditHistory": 54,
+        "employmentYears": 6,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 715
+    },
+    {
+        "customerId": "CUST-0066",
+        "computationType": "COLLATERAL_VALUATION",
+        "assetType": "COMMERCIAL_PROPERTY",
+        "marketValue": 4100000,
+        "expectedHaircut": 0.30
+    },
+    {
+        "customerId": "CUST-0067",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 260000,
+        "debtToIncome": 0.17,
+        "creditHistory": 138,
+        "employmentYears": 16,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 820
+    },
+    {
+        "customerId": "CUST-0068",
+        "computationType": "RISK_MODEL",
+        "portfolioValue": 18000000,
+        "dailyReturns": [
+            -0.035,
+            0.025,
+            -0.015,
+            0.03,
+            -0.02
+        ],
+        "confidence": 0.95
+    },
+    {
+        "customerId": "CUST-0069",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 82000,
+        "debtToIncome": 0.41,
+        "creditHistory": 36,
+        "employmentYears": 4,
+        "expectedDecision": "REVIEW",
+        "expectedScore": 645
+    },
+    {
+        "customerId": "CUST-0070",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 350000,
+        "debtToIncome": 0.09,
+        "creditHistory": 192,
+        "employmentYears": 22,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 850
+    },
+    {
+        "customerId": "CUST-0071",
+        "computationType": "AML_CHECK",
+        "transactionVolume": 80000,
+        "uniqueCountries": 1,
+        "expectedRisk": "LOW"
+    },
+    {
+        "customerId": "CUST-0072",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 142000,
+        "debtToIncome": 0.29,
+        "creditHistory": 66,
+        "employmentYears": 7,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 740
+    },
+    {
+        "customerId": "CUST-0073",
+        "computationType": "COLLATERAL_VALUATION",
+        "assetType": "REAL_ESTATE",
+        "marketValue": 3800000,
+        "expectedHaircut": 0.20
+    },
+    {
+        "customerId": "CUST-0074",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 73000,
+        "debtToIncome": 0.46,
+        "creditHistory": 24,
+        "employmentYears": 2,
+        "expectedDecision": "DECLINED",
+        "expectedScore": 570
+    },
+    {
+        "customerId": "CUST-0075",
+        "computationType": "KYC_ASSESSMENT",
+        "documentType": "PASSPORT",
+        "country": "AU",
+        "verificationLevel": "ENHANCED"
+    },
+    {
+        "customerId": "CUST-0076",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 205000,
+        "debtToIncome": 0.23,
+        "creditHistory": 108,
+        "employmentYears": 13,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 800
+    },
+    {
+        "customerId": "CUST-0077",
+        "computationType": "RISK_MODEL",
+        "portfolioValue": 7500000,
+        "dailyReturns": [
+            -0.02,
+            0.015,
+            -0.008,
+            0.022,
+            -0.013
+        ],
+        "confidence": 0.99
+    },
+    {
+        "customerId": "CUST-0078",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 168000,
+        "debtToIncome": 0.26,
+        "creditHistory": 78,
+        "employmentYears": 9,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 765
+    },
+    {
+        "customerId": "CUST-0079",
+        "computationType": "AML_CHECK",
+        "transactionVolume": 1200000,
+        "uniqueCountries": 8,
+        "expectedRisk": "MEDIUM"
+    },
+    {
+        "customerId": "CUST-0080",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 58000,
+        "debtToIncome": 0.51,
+        "creditHistory": 18,
+        "employmentYears": 1,
+        "expectedDecision": "DECLINED",
+        "expectedScore": 530
+    },
+    {
+        "customerId": "CUST-0081",
+        "computationType": "COLLATERAL_VALUATION",
+        "assetType": "SECURITIES",
+        "marketValue": 4500000,
+        "expectedHaircut": 0.15
+    },
+    {
+        "customerId": "CUST-0082",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 240000,
+        "debtToIncome": 0.19,
+        "creditHistory": 120,
+        "employmentYears": 15,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 810
+    },
+    {
+        "customerId": "CUST-0083",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 92000,
+        "debtToIncome": 0.39,
+        "creditHistory": 42,
+        "employmentYears": 5,
+        "expectedDecision": "REVIEW",
+        "expectedScore": 665
+    },
+    {
+        "customerId": "CUST-0084",
+        "computationType": "KYC_ASSESSMENT",
+        "documentType": "NATIONAL_ID",
+        "country": "KR",
+        "verificationLevel": "STANDARD"
+    },
+    {
+        "customerId": "CUST-0085",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 310000,
+        "debtToIncome": 0.13,
+        "creditHistory": 150,
+        "employmentYears": 18,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 838
+    },
+    {
+        "customerId": "CUST-0086",
+        "computationType": "AML_CHECK",
+        "transactionVolume": 3200000,
+        "uniqueCountries": 14,
+        "expectedRisk": "HIGH"
+    },
+    {
+        "customerId": "CUST-0087",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 128000,
+        "debtToIncome": 0.31,
+        "creditHistory": 60,
+        "employmentYears": 7,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 730
+    },
+    {
+        "customerId": "CUST-0088",
+        "computationType": "RISK_MODEL",
+        "portfolioValue": 2200000,
+        "dailyReturns": [
+            -0.012,
+            0.008,
+            -0.004,
+            0.015,
+            -0.009
+        ],
+        "confidence": 0.95
+    },
+    {
+        "customerId": "CUST-0089",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 180000,
+        "debtToIncome": 0.24,
+        "creditHistory": 90,
+        "employmentYears": 11,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 780
+    },
+    {
+        "customerId": "CUST-0090",
+        "computationType": "COLLATERAL_VALUATION",
+        "assetType": "COMMERCIAL_PROPERTY",
+        "marketValue": 7200000,
+        "expectedHaircut": 0.30
+    },
+    {
+        "customerId": "CUST-0091",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 65000,
+        "debtToIncome": 0.47,
+        "creditHistory": 30,
+        "employmentYears": 3,
+        "expectedDecision": "REVIEW",
+        "expectedScore": 625
+    },
+    {
+        "customerId": "CUST-0092",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 275000,
+        "debtToIncome": 0.15,
+        "creditHistory": 126,
+        "employmentYears": 15,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 825
+    },
+    {
+        "customerId": "CUST-0093",
+        "computationType": "AML_CHECK",
+        "transactionVolume": 350000,
+        "uniqueCountries": 4,
+        "expectedRisk": "LOW"
+    },
+    {
+        "customerId": "CUST-0094",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 148000,
+        "debtToIncome": 0.29,
+        "creditHistory": 72,
+        "employmentYears": 8,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 745
+    },
+    {
+        "customerId": "CUST-0095",
+        "computationType": "KYC_ASSESSMENT",
+        "documentType": "DRIVERS_LICENSE",
+        "country": "SG",
+        "verificationLevel": "ENHANCED"
+    },
+    {
+        "customerId": "CUST-0096",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 195000,
+        "debtToIncome": 0.21,
+        "creditHistory": 96,
+        "employmentYears": 12,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 788
+    },
+    {
+        "customerId": "CUST-0097",
+        "computationType": "RISK_MODEL",
+        "portfolioValue": 15000000,
+        "dailyReturns": [
+            -0.028,
+            0.02,
+            -0.012,
+            0.025,
+            -0.016
+        ],
+        "confidence": 0.99
+    },
+    {
+        "customerId": "CUST-0098",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 40000,
+        "debtToIncome": 0.62,
+        "creditHistory": 6,
+        "employmentYears": 0,
+        "expectedDecision": "DECLINED",
+        "expectedScore": 470
+    },
+    {
+        "customerId": "CUST-0099",
+        "computationType": "COLLATERAL_VALUATION",
+        "assetType": "REAL_ESTATE",
+        "marketValue": 6500000,
+        "expectedHaircut": 0.20
+    },
+    {
+        "customerId": "CUST-0100",
+        "computationType": "CREDIT_SCORE",
+        "annualIncome": 230000,
+        "debtToIncome": 0.18,
+        "creditHistory": 108,
+        "employmentYears": 14,
+        "expectedDecision": "APPROVED",
+        "expectedScore": 805
+    }
+]

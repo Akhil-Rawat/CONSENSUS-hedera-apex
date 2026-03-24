@@ -1,0 +1,39 @@
+{
+    "name": "consensus-backend",
+    "version": "1.0.0",
+    "description": "CONSENSUS — Institutional-grade verifiable computation receipts on Hedera Consensus Service",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+        "setup": "ts-node scripts/setup.ts",
+        "demo:cross": "ts-node scripts/demo-cross-institution.ts",
+        "demo:tamper": "ts-node scripts/demo-tamper-attempt.ts",
+        "demo:audit": "ts-node scripts/demo-regulator.ts",
+        "demo:bank-a": "ts-node scripts/demo-bank-a.ts",
+        "demo:integrity": "ts-node scripts/generate-integrity-score.ts",
+        "test": "jest --config jest.config.js"
+    },
+    "dependencies": {
+        "@hashgraph/sdk": "^2.51.0",
+        "axios": "^1.7.2",
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.5",
+        "express": "^4.21.0",
+        "js-sha3": "^0.9.3",
+        "uuid": "^10.0.0"
+    },
+    "devDependencies": {
+        "@types/cors": "^2.8.17",
+        "@types/express": "^4.17.21",
+        "@types/jest": "^29.5.12",
+        "@types/node": "^22.5.0",
+        "@types/uuid": "^10.0.0",
+        "jest": "^29.7.0",
+        "ts-jest": "^29.2.4",
+        "ts-node": "^10.9.2",
+        "ts-node-dev": "^2.0.0",
+        "typescript": "^5.5.4"
+    }
+}
